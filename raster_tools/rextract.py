@@ -310,7 +310,10 @@ class Chunk(object):
         }
 
         self.url = request['url']
-        self.response = session.get(**request)
+        try:
+            self.response = session.get(**request)
+        except Exception:
+            self.response = None
 
     @contextlib.contextmanager
     def as_dataset(self):
