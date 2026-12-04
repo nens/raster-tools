@@ -397,7 +397,7 @@ class RasterExtraction:
                 print(chunk.url)
 
                 # print status_code
-                if chunk.reponse is not None:
+                if chunk.response is not None:
                     msg = 'The server responded with status code %s (%s).'
                     status_code = chunk.response.status_code
                     print(msg % (status_code, responses[status_code]))
